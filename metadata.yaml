@@ -1,6 +1,6 @@
 name: astrbot_plugin_random_emoji_images
-display_name: 获取表情包的llm工具
-desc: 一个可扩展的获取特定表情包的llm工具
+display_name: 获取特定表情包插件
+desc: 一个可扩展的获取特定表情包的llm工具插件
 version: v1.0.0
 author: DITF16
 repo: https://github.com/DITF16/astrbot_plugin_random_emoji_images
